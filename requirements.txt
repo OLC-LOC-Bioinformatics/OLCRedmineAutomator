@@ -13,7 +13,7 @@ decorator==4.2.1
 diversitree==0.0.1
 geneseekr==0.3.1
 git-pull-request==2.4.0
-idna==2.7
+idna==3.15
 interop==1.1.4
 ipykernel==4.8.2
 ipython==6.3.1
