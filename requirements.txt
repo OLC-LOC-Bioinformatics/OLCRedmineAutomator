@@ -60,7 +60,7 @@ six==1.11.0
 SQLAlchemy==1.2.4
 tornado==5.0.2
 traitlets==4.3.2
-urllib3==1.22
+urllib3==2.8.0
 wcwidth==0.1.7
 xlrd==1.1.0
 XlsxWriter==1.0.2
