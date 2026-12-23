@@ -51,7 +51,7 @@ python-redmine==2.0.2
 pytz==2017.3
 pyzmq==17.0.0
 rauth==0.7.3
-requests==2.19.1
+requests==2.33.0
 scipy==1.0.0
 seaborn==0.9.0
 simplegeneric==0.8.1
